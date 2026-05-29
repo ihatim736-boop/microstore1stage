@@ -1,0 +1,330 @@
+ [
+{
+"id":1,
+"category":"laptops",
+"name":"Gaming Laptop RTX",
+"seller":"TechStore",
+"price":1400,
+"stock":12,
+"img": "1.png",
+"shipping":20,
+"quantity":0
+},
+{
+"id":2,
+"category":"laptops",
+"name":"Ultrabook Slim",
+"seller":"TechStore",
+"price":1100,
+"stock":10,
+"img":"2.jpg",
+"shipping":18,
+"quantity":0
+
+},
+{
+"id":3,
+"category":"desktop-pc",
+"name":"Gaming Desktop RGB",
+"seller":"TechStore",
+"price":1600,
+"stock":7,
+"img":"3.png",
+"shipping":25,
+"quantity":0
+},
+{
+"id":4,
+"category":"desktop-pc",
+"name":"Office Desktop PC",
+"seller":"TechStore",
+"price":900,
+"stock":15,
+"img":"4.png",
+"shipping":20,
+"quantity":0
+},
+{
+"id":5,
+"category":"pc-accessories",
+"name":"Wireless Mouse",
+"seller":"Logitech",
+"price":35,
+"stock":40,
+"img":"5.png",
+"shipping":6,
+"quantity":0
+},
+{
+"id":6,
+"category":"pc-accessories",
+"name":"Mechanical Keyboard",
+"seller":"Razer",
+"price":120,
+"stock":20,
+"img":"6.png",
+"shipping":8,
+"quantity":0
+},
+{
+"id":7,
+"category":"monitors",
+"name":"27 inch Gaming Monitor",
+"seller":"Samsung",
+"price":350,
+"stock":14,
+"img":"7.png",
+"shipping":15,
+"quantity":0
+},
+{
+"id":8,
+"category":"pc-components",
+"name":"RTX Graphics Card",
+"seller":"Nvidia",
+"price":850,
+"stock":6,
+"img":"8.png",
+"shipping":20,
+"quantity":0
+},
+{
+"id":9,
+"category":"pc-components",
+"name":"16GB RAM DDR4",
+"seller":"Corsair",
+"price":80,
+"stock":35,
+"img":"9.png",
+"shipping":7,
+"quantity":0
+},
+
+{
+"id":10,
+"category":"storage",
+"name":"2TB External HDD",
+"seller":"Seagate",
+"price":120,
+"stock":30,
+"img":"10.png",
+"shipping":7,
+"quantity":0
+},
+{
+"id":11,
+"category":"network",
+"name":"WiFi Router AX3000",
+"seller":"TP-Link",
+"price":90,
+"stock":22,
+"img":"11.png",
+"shipping":6,
+"quantity":0
+},
+
+{
+"id":12,
+"category":"software",
+"name":"Windows License",
+"seller":"Microsoft",
+"price":150,
+"stock":50,
+"img":"12.png",
+"shipping":0,
+"quantity":0
+},
+{
+"id":13,
+"category":"software",
+"name":"Office 365",
+"seller":"Microsoft",
+"price":100,
+"stock":45,
+"img":"13.png",
+"shipping":0,
+"quantity":0
+},
+{
+"id":14,
+"category":"gaming",
+"name":"Gaming Headset",
+"seller":"HyperX",
+"price":95,
+"stock":25,
+"img":"14.png",
+"shipping":7,
+"quantity":0
+},
+{
+"id":15,
+"category":"gaming",
+"name":"RGB Gaming Mouse",
+"seller":"Logitech",
+"price":65,
+"stock":28,
+"img":"15.png",
+"shipping":6,
+"quantity":0
+},
+
+
+{
+"id":16,
+"category":"pc-accessories",
+"name":"Laptop Cooling Pad",
+"seller":"CoolerMaster",
+"price":40,
+"stock":20,
+"img":"16.png",
+"shipping":5,
+"quantity":0
+},
+{
+"id":17,
+"category":"pc-accessories",
+"name":"USB-C Hub",
+"seller":"Anker",
+"price":55,
+"stock":30,
+"img":"17.png",
+"shipping":6,
+"quantity":0
+},
+{
+"id":18,
+"category":"pc-accessories",
+"name":"Laptop Stand",
+"seller":"Baseus",
+"price":35,
+"stock":40,
+"img":"18.png",
+"shipping":5,
+"quantity":0
+},
+{
+"id":19,
+"category":"monitors",
+"name":"24 Inch Monitor",
+"seller":"LG",
+"price":220,
+"stock":18,
+"img":"19.png",
+"shipping":12,
+"quantity":0
+},
+{
+"id":20,
+"category":"monitors",
+"name":"4K Monitor",
+"seller":"Dell",
+"price":520,
+"stock":9,
+"img":"20.png",
+"shipping":15,
+"quantity":0
+},
+{
+"id":21,
+"category":"pc-components",
+"name":"Intel i7 Processor",
+"seller":"Intel",
+"price":420,
+"stock":14,
+"img":"21.png",
+"shipping":10,
+"quantity":0
+},
+{
+"id":22,
+"category":"pc-components",
+"name":"AMD Ryzen 7",
+"seller":"AMD",
+"price":390,
+"stock":12,
+"img":"22.png",
+"shipping":10,
+"quantity":0
+},
+
+{
+"id":23,
+"category":"storage",
+"name":"4TB Hard Drive",
+"seller":"Western Digital",
+"price":190,
+"stock":20,
+"img":"23.png",
+"shipping":8,
+"quantity":0
+},
+{
+"id":24,
+"category":"network",
+"name":"WiFi Adapter",
+"seller":"TP-Link",
+"price":30,
+"stock":40,
+"img":"24.png",
+"shipping":5,
+"quantity":0
+},
+
+{
+"id":25,
+"category":"gaming",
+"name":"Gaming Chair",
+"seller":"DXRacer",
+"price":320,
+"stock":11,
+"img":"25.png",
+"shipping":18,
+"quantity":0
+},
+{
+"id":26,
+"category":"gaming",
+"name":"RGB Gaming Desk",
+"seller":"Arozzi",
+"price":450,
+"stock":6,
+"img":"26.png",
+"shipping":20,
+"quantity":0
+},
+{
+"id":27,
+"category":"office-tech",
+"name":"Office Webcam",
+"seller":"Logitech",
+"price":95,
+"stock":24,
+"img":"27.png",
+"shipping":6,
+"quantity":0
+},
+{
+"id":28,
+"category":"office-tech",
+"name":"USB Microphone",
+"seller":"Blue",
+"price":120,
+"stock":17,
+"img":"28.png",
+"shipping":7,
+"quantity":0
+},
+{
+"id":29,
+"category":"pc-accessories",
+"name":"Mouse Pad XL",
+"seller":"SteelSeries",
+"price":25,
+"stock":35,
+"img":"29.png",
+"shipping":4,
+"quantity":0
+}
+
+]
+

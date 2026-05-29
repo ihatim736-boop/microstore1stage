@@ -1,0 +1,134 @@
+.page{
+  padding: 120px 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7, #ffffff);
+  animation: fadePage 0.8s ease;
+}
+
+/* TITLE */
+h1{
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 30px;
+  animation: slideDown 0.6s ease;
+}
+
+/* CATEGORIES */
+.categories{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.cat-btn{
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: #e5e7eb;
+  transition: 0.3s;
+}
+
+.cat-btn:hover{
+  transform: translateY(-2px);
+  background: #d1d5db;
+}
+
+.cat-btn.active{
+  background: black;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* GRID */
+.grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.card{
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  animation: pop 0.5s ease;
+}
+
+.card:hover{
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.card img{
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.card:hover img{
+  transform: scale(1.1);
+}
+
+/* PRICE */
+.price{
+  color: #16a34a;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* ⭐ RATING */
+.rating{
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 10px;
+  color: gold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.card:hover .rating i{
+  transform: scale(1.1) rotate(-5deg);
+}
+
+/* BUTTON */
+.cart-btn{
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-btn:hover{
+  background: #333;
+  transform: scale(1.05);
+}
+
+/* ANIMATIONS */
+@keyframes fadePage{
+  from{opacity: 0;}
+  to{opacity: 1;}
+}
+
+@keyframes slideDown{
+  from{transform: translateY(-20px); opacity: 0;}
+  to{transform: translateY(0); opacity: 1;}
+}
+
+@keyframes pop{
+  from{transform: scale(0.9); opacity: 0;}
+  to{transform: scale(1); opacity: 1;}
+}
